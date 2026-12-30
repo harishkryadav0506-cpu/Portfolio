@@ -25,7 +25,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   },
   {
     "revision": "b2efb619ff34ebc74bd24839799a8ad5",
-    "url": "./static/media/Ajay_Rao_Resume.b2efb619.pdf"
+    "url": "./static/media/Harish_Resume.b2efb619.pdf"
   },
   {
     "revision": "4457817ac2b9993c65e81aa05828fe9c",
@@ -61,7 +61,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   },
   {
     "revision": "a801c9a6c9de0267469e25d6955c0804",
-    "url": "./static/media/ajay_profile.a801c9a6.jpg"
+    "url": "./static/media/harish_profile.a801c9a6.jpg"
   },
   {
     "revision": "eaf02c2d0158b6b4b8c2a0a0cf830a04",
